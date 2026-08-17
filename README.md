@@ -1,3 +1,5 @@
+
+
 [TOC]
 # 自动化接口测试
 # 第一章
@@ -613,7 +615,7 @@ class logger():
         self.log_level = log_level
 
         # 设置log名称
-        self.logger = logging.getLogger(self.log_nam)
+        self.logger = logging.getLogger(self.log_name)
         # 设置log级别
         self.logger.setLevel(log_l[self.log_level])
         # 判断handler是否存在
@@ -1836,7 +1838,7 @@ docker run -d -p 80:8080 -p 50000:50000 -v jenkins:/var/jenkins_home -v /etc/loc
 |-p 50000:50000|将镜像的50000端口映射到服务器的50000端口|
 |-v jenkins:/var/jenkins_home|/var/jenkins_home目录为jenkins工作目录,将硬盘上的一个目录挂载到这个位置, 方便后续更新镜像后继续使用原来的工作目录|
 |-v /etc/localtime:/etc/localtime|让容器使用和服务器使用同样的时间设置|
-|--name jenkins|给容器起个名| 
+|--name jenkins|给容器起个名|
  
 ## 2. Jenkins插件安装及配置:
 ### 2.1 allure:
@@ -1940,10 +1942,3 @@ if __name__ == "__main__":
     - https://github.com/jenkinsci/docker/blob/master/README.md
 - Docker使用:
     - https://www.runoob.com/docker/docker-container-usage.html
-
-
-
-
-
-
-
